@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="palaceGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00f5ff"/>
+      <stop offset="50%" style="stop-color:#b347ff"/>
+      <stop offset="100%" style="stop-color:#ff47ab"/>
+    </linearGradient>
+  </defs>
+  <!-- Palace icon -->
+  <rect x="20" y="40" width="60" height="50" fill="url(#palaceGradient)" rx="4"/>
+  <polygon points="50,10 15,40 85,40" fill="url(#palaceGradient)"/>
+  <!-- Columns -->
+  <rect x="28" y="50" width="8" height="30" fill="#0a0a1a" rx="2"/>
+  <rect x="46" y="50" width="8" height="30" fill="#0a0a1a" rx="2"/>
+  <rect x="64" y="50" width="8" height="30" fill="#0a0a1a" rx="2"/>
+  <!-- Door -->
+  <rect x="42" y="60" width="16" height="30" fill="#0a0a1a" rx="8 8 0 0"/>
+</svg>
